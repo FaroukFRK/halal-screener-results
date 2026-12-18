@@ -1,10 +1,10 @@
 {
-  "run_date": "2026-12-17",
-  "screened": 1833,
+  "run_date": "2026-12-18",
+  "screened": 1830,
   "counts": {
     "PASS": 201,
-    "REVIEW": 487,
-    "FAIL": 1145
+    "REVIEW": 485,
+    "FAIL": 1144
   },
   "max_price": 5.0,
   "limits": {
