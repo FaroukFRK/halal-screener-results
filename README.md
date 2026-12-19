@@ -1,10 +1,10 @@
 # Halal penny-stock screen
 
-**Last run:** 2026-12-18 · US-listed common stocks (Nasdaq, NYSE, NYSE American; no OTC) with a last close under **$5**.
+**Last run:** 2026-12-19 · US-listed common stocks (Nasdaq, NYSE, NYSE American; no OTC) with a last close under **$5**.
 
 | Screened | PASS | REVIEW | FAIL |
 |---|---|---|---|
-| 1830 | 201 | 485 | 1144 |
+| 1796 | 198 | 483 | 1115 |
 
 **Phone app:** https://faroukfrk.github.io/halal-screener-results/ (open in Chrome → ⋮ → *Add to Home screen*)
 
@@ -14,207 +14,204 @@ Full results: [`results/latest.csv`](results/latest.csv) · history in [`results
 
 | Symbol | Name | Price | Market cap | Debt/MC | Cash/MC | Interest/Income | 20d avg vol |
 |---|---|---|---|---|---|---|---|
-| VFS | VinFast Auto Ltd. - Ordinary Shares | $3.02 | $7.1B | 25% | 11% | 1% | 459985 |
-| PGEN | Precigen, Inc. - Common Stock | $4.52 | $1.6B | 6% | 3% | 0% | 4238913 |
-| MNKD | MannKind Corporation - Common Stock | $4.19 | $1.3B | 24% | 7% | 2% | 3278478 |
-| SPWR | SunPower Inc. - Common Stock | $4.83 | $1.0B | 18% | 1% | 0% | 1093628 |
-| SVRA | Savara, Inc. - Common Stock | $4.06 | $895.7M | 4% | 14% | 0% | 4820350 |
-| LXRX | Lexicon Pharmaceuticals, Inc. - Common Stock | $1.80 | $801.4M | 6% | 23% | 0% | 2556148 |
-| NEWP | New Pacific Metals Corp. Common Shares | $4.04 | $694.5M | 0% | 2% | 0% | 704880 |
-| ZJYL | JIN MEDICAL INTERNATIONAL LTD. - Class A Ordi | $4.25 | $665.3M | 3% | 4% | 4% | 52573 |
-| LZ | LegalZoom.com, Inc. - Common Stock | $3.86 | $637.5M | 0% | 29% | 1% | 2021380 |
-| OIO | OIO Group - Ordinary Shares | $1.83 | $636.9M | 1% | 0% | 0% | 115420 |
-| ASM | Avino Silver & Gold Mines Ltd. Common Shares  | $3.68 | $597.3M | 0% | 17% | 0% | 4196255 |
-| USAS | Americas Gold and Silver Corporation Common S | $1.82 | $583.2M | 0% | 22% | 0% | 6767209 |
-| BW | Babcock & Wilcox Enterprises, Inc. Common Sto | $3.99 | $580.3M | 10% | 13% | 0% | 4423799 |
-| GROY | Gold Royalty Corp. Common Shares | $2.54 | $570.3M | 0% | 2% | 0% | 1750402 |
-| ATER | Aterian, Inc. - Common Stock | $2.17 | $569.6M | 0% | 0% | 0% | 625544 |
-| AQST | Aquestive Therapeutics, Inc. - Common Stock | $4.07 | $511.5M | 11% | 18% | 0% | 2497456 |
-| GAU | Galiano Gold Inc. | $1.93 | $501.4M | 0% | 22% | 1% | 1699946 |
-| CERS | Cerus Corporation - Common Stock | $2.47 | $498.8M | 13% | 11% | 0% | 2181299 |
-| GYRE | Gyre Therapeutics, Inc. - Common Stock | $4.22 | $486.7M | 0% | 12% | 0% | 444464 |
-| HNST | The Honest Company, Inc. - Common Stock | $4.46 | $486.5M | 0% | 21% | 0% | 2028604 |
-| RMNI | Rimini Street, Inc. - Common Stock | $4.74 | $438.9M | 10% | 22% | 1% | 711438 |
-| MDXG | MiMedx Group, Inc - Common Stock | $2.98 | $434.9M | 0% | 28% | 1% | 1418985 |
-| SSYS | Stratasys, Ltd. - Common Stock | $4.89 | $421.1M | 0% | 23% | 0% | 975554 |
-| KOPN | Kopin Corporation - Common Stock | $2.21 | $411.1M | 1% | 6% | 3% | 3606781 |
-| SRTA | Strata Critical Medical, Inc. - Class A Commo | $4.49 | $401.0M | 0% | 10% | 0% | 967843 |
-| INVZ | Innoviz Technologies Ltd. - Ordinary shares | $1.87 | $400.4M | 0% | 5% | 0% | 284304 |
-| STLN | Starling Oncology, Inc. - Common Stock | $3.14 | $320.8M | 23% | 12% | 0% | 3527292 |
-| SMRT | SmartRent, Inc. Class A Common Stock | $1.59 | $301.8M | 0% | 30% | 3% | 1597247 |
-| PLX | Protalix BioTherapeutics, Inc. (DE) Common St | $3.40 | $286.7M | 0% | 8% | 0% | 1335302 |
-| DSY | Big Tree Cloud Holdings Limited - Class A Ord | $3.23 | $280.9M | 0% | 1% | 2% | 6790 |
-| RITR | Reitar Logtech Holdings Limited - Class A Ord | $4.49 | $280.4M | 5% | 1% | 0% | 51466 |
-| UAMY | United States Antimony Corporation Common Sto | $1.86 | $277.8M | 0% | 11% | 0% | 5737121 |
-| VFF | Village Farms International, Inc. - Common Sh | $2.24 | $274.0M | 14% | 29% | 1% | 1134285 |
-| VOXR | Vox Royalty Corp. - common stock | $3.96 | $270.7M | 0% | 3% | 0% | 635158 |
-| ITRG | Integra Resources Corp. Common Shares | $1.45 | $264.0M | 0% | 24% | 0% | 2729957 |
-| CDZI | Cadiz, Inc. - Common Stock | $2.80 | $252.1M | 0% | 2% | 0% | 883441 |
-| SSII | SS Innovations International Inc. - Common St | $1.25 | $250.7M | 7% | 7% | 0% | 112112 |
-| PYXS | Pyxis Oncology, Inc. - Common Stock | $2.03 | $242.8M | 0% | 23% | 4% | 1886091 |
-| REI | Ring Energy, Inc. Common Stock | $0.91 | $237.1M | 0% | 1% | 0% | 3831833 |
-| LZM | Lifezone Metals Limited Ordinary Shares | $2.69 | $230.0M | 0% | 9% | 0% | 367850 |
-| ALTO | Alto Ingredients, Inc. - Common Stock | $2.88 | $223.4M | 26% | 11% | 0% | 936979 |
-| HLP | Hongli Group Inc. - Class A Ordinary Shares | $2.94 | $215.9M | 5% | 1% | 0% | 80635 |
-| TRX | TRX Gold Corporation Common Stock | $0.74 | $210.8M | 0% | 4% | 0% | 1241816 |
-| LCTX | Lineage Cell Therapeutics, Inc. Common Stock | $0.76 | $192.2M | 0% | 23% | 0% | 1689040 |
-| KLTR | Kaltura, Inc. - Common Stock | $1.24 | $191.1M | 13% | 18% | 0% | 329884 |
-| CRNT | Ceragon Networks Ltd. - Ordinary Shares | $2.15 | $190.0M | 10% | 20% | 0% | 379061 |
-| SND | Smart Sand, Inc. - Common Stock | $4.19 | $182.3M | 8% | 12% | 0% | 238485 |
-| LTRX | Lantronix, Inc. - Common Stock | $3.75 | $176.0M | 3% | 29% | 0% | 822915 |
-| IMPP | Imperial Petroleum Inc. - Common Shares | $3.90 | $174.1M | 0% | 3% | 4% | 255518 |
-| DHX | DHI Group, Inc. Common Stock | $4.09 | $173.7M | 17% | 2% | 0% | 451162 |
-| CLAR | Clarus Corporation - Common Stock | $4.45 | $170.4M | 0% | 12% | 0% | 567822 |
-| SANG | Sangoma Technologies Corporation - Common Sha | $4.95 | $165.0M | 29% | 8% | 0% | 104775 |
-| HDSN | Hudson Technologies, Inc. - Common Stock | $3.80 | $159.9M | 0% | 22% | 0% | 447520 |
-| BLND | Blend Labs, Inc. Class A Common Stock | $0.66 | $156.8M | 0% | 29% | 3% | 2217161 |
-| CXDO | Crexendo, Inc. - Common Stock | $4.66 | $155.5M | 3% | 15% | 1% | 225249 |
-| TUSK | Mammoth Energy Services, Inc. - Common Stock | $3.18 | $153.0M | 0% | 25% | 0% | 409635 |
-| EPSN | Epsilon Energy Ltd. - Common Shares | $4.96 | $150.2M | 28% | 6% | 0% | 101131 |
-| IGC | IGC Pharma, Inc. Common Stock | $1.27 | $148.2M | 1% | 0% | 0% | 87095 |
-| KRMD | KORU Medical Systems, Inc. - Common Stock | $3.32 | $144.0M | 0% | 5% | 0% | 536183 |
-| FF | FutureFuel Corp.  Common shares | $3.01 | $132.0M | 0% | 16% | 4% | 801400 |
-| EP | Empire Petroleum Corporation Common Stock | $3.14 | $130.7M | 2% | 2% | 0% | 34725 |
-| AMPY | Amplify Energy Corp. Common Stock | $3.24 | $129.6M | 0% | 8% | 0% | 697769 |
-| FCDH | Forcendra Holding Limited - Class A Ordinary  | $2.31 | $127.2M | 0% | 1% | 0% | 70655 |
-| REED | Reed's, Inc. Common Stock | $4.33 | $126.8M | 7% | 2% | 0% | 83339 |
-| DGNX | Diginex Limited - Ordinary Shares | $4.35 | $126.7M | 0% | 1% | 0% | 26628 |
-| XGN | Exagen Inc. - Common Stock | $4.90 | $125.0M | 18% | 23% | 0% | 520677 |
-| ARQ | Arq, Inc. - Common Stock | $2.82 | $124.6M | 23% | 15% | 0% | 267893 |
-| RDGT | Ridgetech, Inc. - Ordinary Shares | $0.90 | $119.8M | 0% | 15% | 0% | 13541 |
-| MKDW | MKDWELL Tech Inc. - Ordinary Shares | $0.79 | $111.8M | 5% | 0% | 0% | 112004 |
-| SLSN | Solesence, Inc. - Common stock | $1.57 | $110.9M | 6% | 1% | 0% | 425403 |
-| ETS | Elite Express Holding Inc. - Class A Common S | $2.25 | $109.6M | 0% | 3% | 0% | 31046 |
-| TII | Titan Mining Corporation Common Shares | $1.19 | $109.0M | 8% | 16% | 0% | 560965 |
-| RSSS | Research Solutions, Inc - Common Stock | $3.14 | $107.2M | 0% | 12% | 0% | 1073645 |
-| CHOW | ChowChow Cloud International Holdings Limited | $2.90 | $102.9M | 1% | 3% | 0% | 40212 |
-| NRXP | NRX Pharmaceuticals, Inc. - Common Stock | $2.26 | $100.2M | 0% | 20% | 1% | 781491 |
-| HTLM | HomesToLife Ltd - Ordinary Shares | $1.04 | $93.3M | 11% | 29% | 0% | 10090 |
-| LUD | Luda Technology Group Limited Ordinary Shares | $4.00 | $90.8M | 14% | 5% | 0% | 1876 |
-| CENN | Cenntro Inc. - Common Stock | $1.30 | $87.9M | 5% | 4% | 0% | 147036 |
-| SKYX | SKYX Platforms Corp. - Common Stock | $0.52 | $84.6M | 20% | 25% | 0% | 691193 |
-| STXS | Stereotaxis, Inc. Common Stock | $0.81 | $81.7M | 3% | 5% | 0% | 1384523 |
-| LFMD | LifeMD, Inc. - Common Stock | $1.67 | $80.7M | 0% | 27% | 0% | 1280845 |
-| HMR | Heidmar Maritime Holdings Corp. - Common Stoc | $1.38 | $80.6M | 0% | 23% | 0% | 505298 |
-| AEI | Alset Inc. - Common Stock | $2.03 | $79.0M | 0% | 12% | 0% | 24420 |
-| ZYBT | Zhengye Biotechnology Holding Limited - Class | $1.59 | $75.5M | 14% | 10% | 0% | 14183 |
-| VIRC | Virco Manufacturing Corporation - Common Stoc | $4.72 | $74.4M | 5% | 12% | 0% | 36864 |
-| HOST | Host Digital Inc. Class A Common Stock | $2.63 | $74.2M | 15% | 16% | 0% | 51979 |
-| NIXX | Nixxy, Inc. - Common Stock | $2.39 | $70.2M | 1% | 1% | 0% | 23800 |
-| NRXS | Neuraxis, Inc. Common Stock | $4.85 | $68.8M | 1% | 7% | 0% | 96552 |
-| SLNG | Stabilis Solutions, Inc. - Common Stock | $3.62 | $67.3M | 12% | 2% | 0% | 20443 |
-| EEIQ | EpicQuest Education Group International Limit | $2.84 | $66.4M | 1% | 8% | 0% | 15077 |
-| SOTK | Sono-Tek Corporation - Common Stock | $4.17 | $65.7M | 0% | 27% | 2% | 42714 |
-| ROC | Rank One Computing Corporation - Common stock | $3.28 | $64.3M | 0% | 12% | 0% | 42273 |
-| CPSH | CPS Technologies Corp. - Common Stock | $3.20 | $62.9M | 0% | 29% | 0% | 120694 |
-| FATN | FatPipe, Inc. - common stock | $4.42 | $62.4M | 7% | 5% | 1% | 48128 |
-| IMDX | Insight Molecular Diagnostics Inc. - Common S | $1.85 | $60.6M | 0% | 18% | 0% | 212598 |
-| NORD | Nordicus Partners Corporation - Common Stock | $3.00 | $60.4M | 0% | 0% | 0% | 26252 |
-| AISP | Airship AI Holdings, Inc - Class A Common Sto | $1.71 | $58.9M | 0% | 22% | 0% | 325246 |
-| CVU | CPI Aerostructures, Inc. Common Stock | $4.43 | $58.7M | 17% | 2% | 0% | 47175 |
-| NMAD | Nomad Power Solutions, Inc. - Common Stock | $3.18 | $58.6M | 10% | 10% | 0% | 304572 |
-| VAI | Valor Energy Incorporated - Common Stock | $2.82 | $56.5M | 0% | 22% | 0% | 51133 |
-| BSIN | Big Sky Industrial Inc. - Common Stock | $1.07 | $56.3M | 15% | 5% | 0% | 2365075 |
-| TGEN | Tecogen Inc. Common Stock | $1.80 | $54.3M | 0% | 10% | 0% | 746024 |
-| GNS | Genius Group Limited Ordinary Shares | $0.34 | $53.9M | 16% | 4% | 0% | 771518 |
-| VRCA | Verrica Pharmaceuticals Inc. - Common Stock | $3.11 | $53.4M | 22% | 27% | 3% | 84721 |
-| LINK | Interlink Electronics, Inc. - Common Stock | $3.39 | $53.4M | 0% | 4% | 0% | 59431 |
-| INSG | Inseego Corp. - Common Stock | $2.88 | $53.2M | 14% | 12% | 0% | 284668 |
-| LNSR | LENSAR, Inc. - Common Stock | $4.27 | $52.5M | 4% | 24% | 0% | 58423 |
-| ICCM | IceCure Medical Ltd. - Ordinary Shares | $0.71 | $52.0M | 0% | 17% | 0% | 5230325 |
-| HUDI | Huadi International Group Co., Ltd. - Ordinar | $3.58 | $51.2M | 28% | 19% | 0% | 10496 |
-| CYAB | Cyabra, Inc. - Common Stock | $1.33 | $51.1M | 4% | 3% | 0% | 378373 |
-| LBGJ | Li Bang International Corporation Inc. - Clas | $2.72 | $51.0M | 1% | 1% | 0% | 311404 |
-| CITR | CitroTech Inc. Common Stock | $1.99 | $49.7M | 0% | 2% | 1% | 44932 |
-| BYRN | Byrna Technologies, Inc. - Common Stock | $2.12 | $49.6M | 0% | 19% | 0% | 217394 |
-| ELPW | Elong Power Holding Limited - Class A Ordinar | $0.80 | $46.4M | 3% | 17% | 0% | 5014616 |
-| ZYMX | JBDI Holdings Limited - Class A Ordinary Shar | $2.36 | $44.9M | 0% | 4% | 0% | 37792 |
-| VCIG | VCI Global Limited - Ordinary Share | $1.70 | $44.7M | 0% | 5% | 0% | 48130 |
-| POCI | Precision Optics Corporation, Inc. - Common s | $4.02 | $44.2M | 3% | 20% | 0% | 25944 |
-| SORA | AsiaStrategy - Ordinary Shares | $1.76 | $43.8M | 12% | 3% | 1% | 3917 |
-| RNXT | RenovoRx, Inc. - Common Stock | $0.90 | $43.3M | 0% | 24% | 0% | 255322 |
-| ECOR | electroCore, Inc. - Common Stock | $4.69 | $43.3M | 19% | 17% | 1% | 186978 |
-| OFAL | OFA Group - Class A Ordinary Shares | $1.64 | $43.2M | 1% | 1% | 0% | 700557 |
-| PODC | PodcastOne, Inc. - Common Stock | $1.38 | $43.2M | 0% | 17% | 0% | 67404 |
-| TPCS | TechPrecision Corporation - Common stock | $4.21 | $43.1M | 9% | 1% | 0% | 64287 |
-| RTB | RTB Digital, Inc. - Common Stock | $2.92 | $42.3M | 3% | 9% | 0% | 33373 |
-| AIRG | Airgain, Inc. - Common Stock | $3.16 | $41.8M | 0% | 18% | 0% | 48020 |
-| HOUR | Hour Loop, Inc. - common stock | $1.18 | $41.7M | 2% | 3% | 0% | 8538 |
-| PRZO | ParaZero Technologies Ltd. - Ordinary Shares | $2.05 | $40.3M | 0% | 10% | 0% | 34014 |
-| BFRG | Bullfrog AI Holdings, Inc. - Common Stock | $1.96 | $36.6M | 0% | 14% | 0% | 479077 |
-| MAMO | Massimo Group - Common Stock | $0.85 | $35.4M | 0% | 9% | 0% | 31324 |
-| ELOG | Eastern International Ltd. - Ordinary Shares | $2.72 | $34.9M | 16% | 9% | 0% | 2917837 |
-| CCEL | Cryo-Cell International, Inc. Common Stock | $4.21 | $33.9M | 24% | 12% | 0% | 11507 |
-| NEPH | Nephros, Inc. - Common Stock | $3.03 | $32.9M | 0% | 14% | 1% | 75453 |
-| HHS | Harte Hanks, Inc. - Common Stock | $4.40 | $32.8M | 19% | 7% | 0% | 143226 |
-| GRDX | GridAI Power Corp. - Common Stock | $3.18 | $32.6M | 6% | 1% | 0% | 101991 |
-| BOF | BranchOut Food Inc. - Common Stock | $1.66 | $32.6M | 25% | 1% | 0% | 62181 |
-| DAIO | Data I/O Corporation - Common Stock | $2.60 | $31.9M | 0% | 29% | 1% | 28956 |
-| QTEX | QTREX Quantum Ltd. - Ordinary Shares | $0.81 | $29.1M | 0% | 11% | 0% | 4207833 |
-| GEOS | Geospace Technologies Corporation - Common St | $2.20 | $28.5M | 26% | 22% | 3% | 131476 |
-| NAMM | Namib Minerals - Ordinary Shares | $0.51 | $27.7M | 19% | 7% | 0% | 285555 |
-| ACCL | Acco Group Holdings Limited - Class A Ordinar | $1.89 | $26.4M | 0% | 24% | 0% | 3146 |
-| JVA | Coffee Holding Co., Inc. - Common Stock | $4.54 | $25.9M | 8% | 11% | 0% | 51312 |
-| YSXT | YSX Tech. Co., Ltd  - Class A Ordinary Shares | $1.06 | $25.5M | 0% | 23% | 0% | 7831155 |
-| EXOZ | eXoZymes Inc. - Common Stock | $2.57 | $24.3M | 0% | 13% | 0% | 13115 |
-| FTFT | Future FinTech Group Inc. - Common Stock | $2.79 | $24.2M | 8% | 21% | 2% | 34710 |
-| CRIS | Curis, Inc. - Common Stock | $2.54 | $24.2M | 0% | 23% | 3% | 104195 |
-| CRWS | Crown Crafts, Inc. - Common Stock | $2.19 | $23.8M | 22% | 2% | 0% | 45888 |
-| XTIA | XTI Aerospace, Inc. Common Stock  - Common St | $0.61 | $23.4M | 28% | 24% | 0% | 1126954 |
-| DXLG | Destination XL Group, Inc. - Common Stock | $0.42 | $23.4M | 0% | 28% | 0% | 99849 |
-| INDO | Indonesia Energy Corporation Limited Ordinary | $1.49 | $22.9M | 0% | 21% | 0% | 149097 |
-| TOMZ | TOMI Environmental Solutions, Inc. - Common S | $2.18 | $21.8M | 3% | 1% | 2% | 14246 |
-| RYOJ | rYojbaba Co., Ltd. - Common Shares | $1.85 | $21.4M | 19% | 29% | 0% | 11578 |
-| HKPD | Cellyan Biotechnology Co., Ltd  - Class A Ord | $1.29 | $21.1M | 10% | 2% | 0% | 49949 |
-| AMCI | AMC Robotics Corporation - Common Stock | $0.86 | $20.6M | 10% | 23% | 0% | 178800 |
-| RECT | Rectitude Holdings Ltd - Ordinary Shares | $1.40 | $20.2M | 15% | 23% | 0% | 7929 |
-| CPHI | China Pharma Holdings, Inc. Common Stock | $0.47 | $20.2M | 19% | 18% | 0% | 115643 |
-| PASW | Ping An Biomedical Co., Ltd. - Class A Ordina | $0.98 | $20.1M | 7% | 26% | 1% | 1450930 |
-| GOAI | Eva Live Inc. - Common Stock | $0.48 | $19.7M | 17% | 14% | 0% | 70426 |
-| COCP | Cocrystal Pharma, Inc. - Common Stock | $1.02 | $19.7M | 0% | 25% | 0% | 53082 |
-| DLXY | Delixy Holdings Limited - Class A Ordinary Sh | $1.16 | $19.0M | 21% | 9% | 0% | 10792 |
-| RVP | Retractable Technologies, Inc. Common Stock | $0.62 | $18.6M | 3% | 10% | 0% | 30882 |
-| FBGL | FBS Global Limited - Ordinary Shares | $1.32 | $17.8M | 1% | 22% | 0% | 19616 |
-| XHLD | TEN Holdings, Inc. - Common Stock | $1.42 | $17.1M | 0% | 21% | 0% | 572605 |
-| GIFT | Giftify, Inc. - Common Stock | $0.46 | $16.6M | 23% | 24% | 0% | 159642 |
-| ACCS | ACCESS Newswire Inc. Common Stock | $3.91 | $14.7M | 13% | 20% | 0% | 17300 |
-| ONEG | OneConstruction Group Limited - Ordinary Shar | $0.90 | $14.4M | 6% | 12% | 0% | 72463 |
-| SPPL | SIMPPLE LTD. - Ordinary Shares | $2.33 | $13.5M | 11% | 18% | 0% | 43894 |
-| ANPA | Rich Sparkle Holdings Limited - Ordinary Shar | $1.07 | $13.3M | 0% | 28% | 0% | 258142 |
-| EFOI | Energy Focus, Inc. - Common Stock | $2.09 | $13.3M | 7% | 25% | 0% | 17750 |
-| OMSW | Ohmyswift Limited - Class A Ordinary Shares | $0.60 | $13.3M | 10% | 27% | 0% | 11398509 |
-| NTRP | NextTrip, Inc. - Common Stock | $0.84 | $12.9M | 4% | 9% | 0% | 122994 |
-| INLX | Intellinetics, Inc. Common Stock | $2.81 | $12.6M | 0% | 23% | 0% | 10426 |
-| ARTW | Art's-Way Manufacturing Co., Inc. - Common St | $2.41 | $12.5M | 29% | 0% | 0% | 10896 |
-| SMSI | Smith Micro Software, Inc. - Common Stock | $2.20 | $12.3M | 17% | 19% | 0% | 12602 |
-| ELWT | Elauwit Connection, Inc. - Common Stock | $1.83 | $12.1M | 0% | 22% | 0% | 16815 |
-| LHAI | Linkhome Holdings Inc. - Common stock | $0.61 | $11.5M | 0% | 23% | 0% | 55481 |
-| BEEM | Beam Global - Common Stock | $0.48 | $11.5M | 1% | 14% | 0% | 246620 |
-| BSEM | BioStem Technologies, Inc. - Common Stock | $0.60 | $11.4M | 9% | 8% | 0% | 209358 |
-| ZDAI | DirectBooking Technology Co., Ltd. - Class A  | $1.32 | $11.1M | 8% | 1% | 0% | 13938 |
-| AQB | AquaBounty Technologies, Inc. - Common Stock | $0.80 | $10.6M | 0% | 1% | 0% | 35124 |
-| LOBO | LOBO TECHNOLOGIES LTD. - Class A Ordinary Sha | $0.82 | $10.3M | 30% | 16% | 0% | 154807 |
-| JCTC | Jewett-Cameron Trading Company - Common Share | $2.67 | $9.4M | 0% | 20% | 0% | 8786 |
-| NWTG | Newton Golf Company, Inc. - Common Stock | $0.86 | $8.8M | 13% | 6% | 1% | 61350 |
-| MMA | Mixed Martial Arts Group Limited Ordinary Sha | $0.27 | $8.3M | 0% | 25% | 0% | 162583 |
-| SXTP | 60 Degrees Pharmaceuticals, Inc. - Common Sto | $1.85 | $8.3M | 2% | 4% | 0% | 410272 |
-| GDTC | CytoMed Therapeutics Limited - Ordinary Share | $0.66 | $7.8M | 4% | 21% | 0% | 11666 |
-| BLIN | Bridgeline Digital, Inc. - Common Stock | $0.59 | $7.4M | 3% | 20% | 0% | 112610 |
-| OLB | The OLB Group, Inc. - Common Stock | $0.22 | $7.0M | 4% | 15% | 0% | 27196941 |
-| PLAG | Planet Green Holdings Corp. Common Stock | $0.45 | $6.4M | 0% | 6% | 0% | 10758338 |
-| SLGB | Smart Logistics Global Limited - Class A Ordi | $0.14 | $6.1M | 0% | 7% | 0% | 6827837 |
-| GITS | Global Interactive Technologies, Inc. Common  | $1.21 | $5.9M | 1% | 4% | 0% | 16658 |
-| PRSO | Peraso Inc. - Common Stock | $0.24 | $5.0M | 0% | 13% | 0% | 616653 |
-| TPST | Tempest Therapeutics, Inc. - Common Stock | $0.23 | $4.6M | 0% | 20% | 0% | 20680675 |
-| ZTG | Zenta Group Company Limited - Class A Ordinar | $0.32 | $3.7M | 0% | 28% | 0% | 390542 |
-| CLIK | Click Holdings Limited - Ordinary Share | $0.42 | $3.6M | 0% | 16% | 0% | 960496 |
-| ATCX | Atlas Critical Minerals Corporation - Common  | $1.04 | $3.6M | 0% | 1% | 0% | 12067 |
-| VS | Versus Systems Inc. - Common Stock | $0.56 | $3.5M | 0% | 27% | 0% | 8660 |
-| QNME | Quanome Technologies, Inc. - Common Stock | $0.09 | $3.3M | 2% | 20% | 4% | 12548390 |
-| EUDA | Euda Health Holdings Limited - Class A Ordina | $1.65 | $3.1M | 0% | 11% | 0% | 203159 |
-| ADVB | Advanced Biomed Inc. - Common Stock | $1.75 | $2.9M | 0% | 7% | 0% | 43338 |
-| ATPC | Agape ATP Corporation - Common Stock | $1.67 | $1.7M | 0% | 3% | 0% | 2019820 |
-| JUNS | Jupiter Neurosciences, Inc. - Common Stock | $0.86 | $1.1M | 20% | 26% | 0% | 2049693 |
+| VFS | VinFast Auto Ltd. - Ordinary Shares | $2.99 | $7.0B | 25% | 11% | 1% | 419185 |
+| RXRX | Recursion Pharmaceuticals, Inc. - Class A Com | $3.03 | $1.9B | 1% | 30% | 0% | 20768237 |
+| PGEN | Precigen, Inc. - Common Stock | $4.47 | $1.6B | 6% | 3% | 0% | 4524350 |
+| MNKD | MannKind Corporation - Common Stock | $4.37 | $1.4B | 23% | 7% | 2% | 3510703 |
+| SVRA | Savara, Inc. - Common Stock | $4.23 | $933.2M | 3% | 14% | 0% | 4613669 |
+| LXRX | Lexicon Pharmaceuticals, Inc. - Common Stock | $1.92 | $854.9M | 6% | 21% | 0% | 2643037 |
+| ATER | Aterian, Inc. - Common Stock | $2.76 | $722.8M | 0% | 0% | 0% | 1144162 |
+| OIO | OIO Group - Ordinary Shares | $2.07 | $718.7M | 1% | 0% | 0% | 116012 |
+| NEWP | New Pacific Metals Corp. Common Shares | $4.07 | $699.7M | 0% | 2% | 0% | 746615 |
+| LZ | LegalZoom.com, Inc. - Common Stock | $4.01 | $662.3M | 0% | 27% | 1% | 2201030 |
+| ZJYL | JIN MEDICAL INTERNATIONAL LTD. - Class A Ordi | $4.18 | $654.4M | 3% | 5% | 4% | 54595 |
+| USAS | Americas Gold and Silver Corporation Common S | $2.03 | $650.5M | 0% | 20% | 0% | 7006198 |
+| ASM | Avino Silver & Gold Mines Ltd. Common Shares  | $3.96 | $642.7M | 0% | 16% | 0% | 4296260 |
+| BW | Babcock & Wilcox Enterprises, Inc. Common Sto | $4.24 | $616.7M | 9% | 12% | 0% | 4538145 |
+| GROY | Gold Royalty Corp. Common Shares | $2.69 | $604.0M | 0% | 2% | 0% | 1741885 |
+| ALEC | Alector, Inc. - Common Stock | $3.54 | $527.0M | 0% | 26% | 0% | 3045491 |
+| HNST | The Honest Company, Inc. - Common Stock | $4.78 | $521.4M | 0% | 20% | 0% | 1973736 |
+| CERS | Cerus Corporation - Common Stock | $2.58 | $521.0M | 12% | 11% | 0% | 1993947 |
+| GAU | Galiano Gold Inc. | $1.97 | $511.8M | 0% | 21% | 1% | 1706730 |
+| AQST | Aquestive Therapeutics, Inc. - Common Stock | $4.06 | $510.3M | 11% | 18% | 0% | 2607333 |
+| KOPN | Kopin Corporation - Common Stock | $2.49 | $463.2M | 1% | 6% | 3% | 3784268 |
+| RMNI | Rimini Street, Inc. - Common Stock | $4.88 | $452.4M | 9% | 21% | 1% | 700425 |
+| MDXG | MiMedx Group, Inc - Common Stock | $3.06 | $446.5M | 0% | 27% | 1% | 1672074 |
+| INVZ | Innoviz Technologies Ltd. - Ordinary shares | $1.96 | $419.6M | 0% | 4% | 0% | 276792 |
+| GYRE | Gyre Therapeutics, Inc. - Common Stock | $3.62 | $417.5M | 0% | 14% | 0% | 477524 |
+| SRTA | Strata Critical Medical, Inc. - Class A Commo | $4.67 | $417.1M | 0% | 10% | 0% | 945692 |
+| STLN | Starling Oncology, Inc. - Common Stock | $3.47 | $353.9M | 21% | 10% | 0% | 3540887 |
+| PLX | Protalix BioTherapeutics, Inc. (DE) Common St | $3.67 | $309.5M | 0% | 7% | 0% | 1324511 |
+| SMRT | SmartRent, Inc. Class A Common Stock | $1.60 | $303.7M | 0% | 29% | 3% | 1645317 |
+| UAMY | United States Antimony Corporation Common Sto | $1.99 | $297.2M | 0% | 10% | 0% | 5893158 |
+| VFF | Village Farms International, Inc. - Common Sh | $2.36 | $288.7M | 13% | 28% | 1% | 1198860 |
+| LZM | Lifezone Metals Limited Ordinary Shares | $3.31 | $283.0M | 0% | 7% | 0% | 392667 |
+| SSII | SS Innovations International Inc. - Common St | $1.38 | $276.8M | 7% | 7% | 0% | 110865 |
+| RITR | Reitar Logtech Holdings Limited - Class A Ord | $4.43 | $276.6M | 5% | 1% | 0% | 45951 |
+| VOXR | Vox Royalty Corp. - common stock | $4.03 | $275.5M | 0% | 3% | 0% | 625651 |
+| ITRG | Integra Resources Corp. Common Shares | $1.51 | $274.9M | 0% | 23% | 0% | 2622603 |
+| CDZI | Cadiz, Inc. - Common Stock | $2.97 | $267.4M | 0% | 2% | 0% | 869731 |
+| PYXS | Pyxis Oncology, Inc. - Common Stock | $2.23 | $266.7M | 0% | 21% | 4% | 2012271 |
+| DSY | Big Tree Cloud Holdings Limited - Class A Ord | $2.95 | $256.6M | 0% | 1% | 2% | 7235 |
+| REI | Ring Energy, Inc. Common Stock | $0.96 | $250.1M | 0% | 1% | 0% | 3997972 |
+| ALTO | Alto Ingredients, Inc. - Common Stock | $2.93 | $227.3M | 26% | 11% | 0% | 958186 |
+| TRX | TRX Gold Corporation Common Stock | $0.77 | $219.3M | 0% | 4% | 0% | 1229977 |
+| HLP | Hongli Group Inc. - Class A Ordinary Shares | $2.82 | $207.1M | 6% | 1% | 0% | 69612 |
+| LCTX | Lineage Cell Therapeutics, Inc. Common Stock | $0.78 | $197.3M | 0% | 23% | 0% | 1806040 |
+| CRNT | Ceragon Networks Ltd. - Ordinary Shares | $2.21 | $195.3M | 10% | 20% | 0% | 369073 |
+| KLTR | Kaltura, Inc. - Common Stock | $1.23 | $189.5M | 13% | 18% | 0% | 330213 |
+| SND | Smart Sand, Inc. - Common Stock | $4.34 | $188.8M | 8% | 11% | 0% | 231788 |
+| LTRX | Lantronix, Inc. - Common Stock | $3.96 | $185.9M | 3% | 28% | 0% | 791729 |
+| IGC | IGC Pharma, Inc. Common Stock | $1.54 | $179.7M | 0% | 0% | 0% | 90825 |
+| IMPP | Imperial Petroleum Inc. - Common Shares | $3.95 | $176.4M | 0% | 3% | 4% | 260060 |
+| DHX | DHI Group, Inc. Common Stock | $4.14 | $175.8M | 17% | 2% | 0% | 471948 |
+| CLAR | Clarus Corporation - Common Stock | $4.33 | $165.8M | 0% | 13% | 0% | 574629 |
+| SANG | Sangoma Technologies Corporation - Common Sha | $4.97 | $165.7M | 29% | 8% | 0% | 106905 |
+| KRMD | KORU Medical Systems, Inc. - Common Stock | $3.78 | $164.0M | 0% | 4% | 0% | 554151 |
+| CXDO | Crexendo, Inc. - Common Stock | $4.87 | $162.5M | 3% | 14% | 1% | 233810 |
+| TUSK | Mammoth Energy Services, Inc. - Common Stock | $3.30 | $158.8M | 0% | 24% | 0% | 424690 |
+| HDSN | Hudson Technologies, Inc. - Common Stock | $3.76 | $158.3M | 0% | 22% | 0% | 499162 |
+| BLND | Blend Labs, Inc. Class A Common Stock | $0.65 | $154.2M | 0% | 30% | 3% | 2561227 |
+| FF | FutureFuel Corp.  Common shares | $3.25 | $142.6M | 0% | 15% | 4% | 802437 |
+| REED | Reed's, Inc. Common Stock | $4.80 | $140.5M | 7% | 1% | 0% | 116337 |
+| TLSI | TriSalus Life Sciences, Inc. - Common Stock | $2.27 | $140.1M | 23% | 29% | 1% | 373617 |
+| AMPY | Amplify Energy Corp. Common Stock | $3.29 | $131.6M | 0% | 8% | 0% | 703263 |
+| EP | Empire Petroleum Corporation Common Stock | $3.15 | $131.2M | 2% | 2% | 0% | 34790 |
+| ARQ | Arq, Inc. - Common Stock | $2.90 | $128.1M | 22% | 15% | 0% | 264481 |
+| TII | Titan Mining Corporation Common Shares | $1.39 | $127.3M | 7% | 14% | 0% | 569002 |
+| XGN | Exagen Inc. - Common Stock | $4.99 | $127.3M | 18% | 22% | 0% | 505238 |
+| FCDH | Forcendra Holding Limited - Class A Ordinary  | $2.28 | $125.5M | 0% | 1% | 0% | 70382 |
+| ETS | Elite Express Holding Inc. - Class A Common S | $2.37 | $115.5M | 0% | 3% | 0% | 39420 |
+| SLSN | Solesence, Inc. - Common stock | $1.63 | $115.2M | 5% | 1% | 0% | 410966 |
+| RDGT | Ridgetech, Inc. - Ordinary Shares | $0.86 | $114.5M | 0% | 16% | 0% | 13505 |
+| MKDW | MKDWELL Tech Inc. - Ordinary Shares | $0.81 | $114.1M | 5% | 0% | 0% | 108479 |
+| RSSS | Research Solutions, Inc - Common Stock | $3.15 | $107.6M | 0% | 12% | 0% | 1077865 |
+| OWLT | Owlet, Inc. Class A Common Stock | $3.58 | $107.0M | 10% | 30% | 0% | 182276 |
+| NRXP | NRX Pharmaceuticals, Inc. - Common Stock | $2.21 | $98.0M | 0% | 20% | 1% | 769540 |
+| CENN | Cenntro Inc. - Common Stock | $1.41 | $95.3M | 5% | 4% | 0% | 145351 |
+| CHOW | ChowChow Cloud International Holdings Limited | $2.67 | $94.8M | 1% | 3% | 0% | 39368 |
+| LUD | Luda Technology Group Limited Ordinary Shares | $3.67 | $83.3M | 15% | 6% | 0% | 1974 |
+| SKYX | SKYX Platforms Corp. - Common Stock | $0.51 | $83.0M | 21% | 25% | 0% | 668159 |
+| STXS | Stereotaxis, Inc. Common Stock | $0.82 | $82.7M | 3% | 5% | 0% | 1341867 |
+| HMR | Heidmar Maritime Holdings Corp. - Common Stoc | $1.41 | $82.4M | 0% | 23% | 0% | 510473 |
+| HOST | Host Digital Inc. Class A Common Stock | $2.84 | $80.1M | 13% | 15% | 0% | 86623 |
+| LFMD | LifeMD, Inc. - Common Stock | $1.65 | $79.8M | 0% | 27% | 0% | 1400632 |
+| AEI | Alset Inc. - Common Stock | $2.01 | $78.2M | 0% | 12% | 0% | 30664 |
+| NIXX | Nixxy, Inc. - Common Stock | $2.56 | $75.2M | 1% | 1% | 0% | 23214 |
+| ZYBT | Zhengye Biotechnology Holding Limited - Class | $1.57 | $74.4M | 14% | 10% | 0% | 13369 |
+| FATN | FatPipe, Inc. - common stock | $4.89 | $69.1M | 6% | 4% | 1% | 49567 |
+| SOTK | Sono-Tek Corporation - Common Stock | $4.35 | $68.5M | 0% | 26% | 2% | 39981 |
+| SLNG | Stabilis Solutions, Inc. - Common Stock | $3.65 | $67.9M | 12% | 2% | 0% | 20167 |
+| CPSH | CPS Technologies Corp. - Common Stock | $3.43 | $67.4M | 0% | 27% | 0% | 116478 |
+| ROC | Rank One Computing Corporation - Common stock | $3.30 | $64.7M | 0% | 12% | 0% | 47072 |
+| EEIQ | EpicQuest Education Group International Limit | $2.72 | $63.6M | 1% | 8% | 0% | 13834 |
+| NORD | Nordicus Partners Corporation - Common Stock | $3.10 | $62.4M | 0% | 0% | 0% | 35700 |
+| AISP | Airship AI Holdings, Inc - Class A Common Sto | $1.76 | $60.6M | 0% | 21% | 0% | 324192 |
+| IMDX | Insight Molecular Diagnostics Inc. - Common S | $1.84 | $60.3M | 0% | 18% | 0% | 228102 |
+| CVU | CPI Aerostructures, Inc. Common Stock | $4.50 | $59.6M | 17% | 2% | 0% | 50671 |
+| GNS | Genius Group Limited Ordinary Shares | $0.37 | $59.6M | 14% | 4% | 0% | 742978 |
+| VAI | Valor Energy Incorporated - Common Stock | $2.90 | $58.1M | 0% | 22% | 0% | 49163 |
+| BSIN | Big Sky Industrial Inc. - Common Stock | $1.10 | $57.9M | 15% | 5% | 0% | 2349319 |
+| INSG | Inseego Corp. - Common Stock | $3.11 | $57.5M | 13% | 11% | 0% | 286673 |
+| TGEN | Tecogen Inc. Common Stock | $1.88 | $56.8M | 0% | 9% | 0% | 759420 |
+| NMAD | Nomad Power Solutions, Inc. - Common Stock | $3.06 | $56.4M | 10% | 10% | 0% | 289362 |
+| VRCA | Verrica Pharmaceuticals Inc. - Common Stock | $3.25 | $55.8M | 21% | 26% | 3% | 94872 |
+| LINK | Interlink Electronics, Inc. - Common Stock | $3.50 | $55.1M | 0% | 4% | 0% | 59365 |
+| BYRN | Byrna Technologies, Inc. - Common Stock | $2.33 | $54.5M | 0% | 17% | 0% | 227900 |
+| HUDI | Huadi International Group Co., Ltd. - Ordinar | $3.75 | $53.6M | 27% | 18% | 0% | 10224 |
+| LNSR | LENSAR, Inc. - Common Stock | $4.32 | $53.4M | 4% | 24% | 0% | 61175 |
+| CULP | Culp, Inc. - Common Shares | $4.16 | $53.3M | 25% | 28% | 1% | 78226 |
+| CYAB | Cyabra, Inc. - Common Stock | $1.37 | $52.6M | 4% | 3% | 0% | 364977 |
+| ICCM | IceCure Medical Ltd. - Ordinary Shares | $0.70 | $51.2M | 0% | 17% | 0% | 5227022 |
+| PODC | PodcastOne, Inc. - Common Stock | $1.63 | $51.0M | 0% | 14% | 0% | 66650 |
+| LBGJ | Li Bang International Corporation Inc. - Clas | $2.72 | $51.0M | 1% | 1% | 0% | 311953 |
+| CITR | CitroTech Inc. Common Stock | $2.00 | $49.9M | 0% | 2% | 1% | 46597 |
+| ZYMX | JBDI Holdings Limited - Class A Ordinary Shar | $2.42 | $46.1M | 0% | 4% | 0% | 37954 |
+| POCI | Precision Optics Corporation, Inc. - Common s | $4.08 | $44.9M | 3% | 20% | 0% | 25359 |
+| RNXT | RenovoRx, Inc. - Common Stock | $0.92 | $44.6M | 0% | 23% | 0% | 243949 |
+| ELPW | Elong Power Holding Limited - Class A Ordinar | $0.76 | $44.1M | 3% | 18% | 0% | 5020872 |
+| RTB | RTB Digital, Inc. - Common Stock | $3.00 | $43.5M | 3% | 9% | 0% | 32342 |
+| TPCS | TechPrecision Corporation - Common stock | $4.24 | $43.4M | 9% | 1% | 0% | 64515 |
+| SORA | AsiaStrategy - Ordinary Shares | $1.70 | $42.3M | 12% | 3% | 1% | 3574 |
+| AIRG | Airgain, Inc. - Common Stock | $3.18 | $42.0M | 0% | 18% | 0% | 46932 |
+| HOUR | Hour Loop, Inc. - common stock | $1.15 | $40.5M | 2% | 3% | 0% | 8420 |
+| VCIG | VCI Global Limited - Ordinary Share | $1.53 | $40.4M | 0% | 6% | 0% | 46544 |
+| OFAL | OFA Group - Class A Ordinary Shares | $1.53 | $40.3M | 1% | 1% | 0% | 700242 |
+| PRZO | ParaZero Technologies Ltd. - Ordinary Shares | $1.99 | $39.1M | 0% | 11% | 0% | 36761 |
+| BFRG | Bullfrog AI Holdings, Inc. - Common Stock | $2.09 | $39.1M | 0% | 13% | 0% | 478986 |
+| MAMO | Massimo Group - Common Stock | $0.90 | $37.3M | 0% | 9% | 0% | 30513 |
+| XTIA | XTI Aerospace, Inc. Common Stock  - Common St | $0.96 | $36.8M | 18% | 15% | 0% | 1170539 |
+| ELOG | Eastern International Ltd. - Ordinary Shares | $2.80 | $35.9M | 15% | 9% | 0% | 3060322 |
+| CCEL | Cryo-Cell International, Inc. Common Stock | $4.37 | $35.2M | 23% | 12% | 0% | 11886 |
+| NEPH | Nephros, Inc. - Common Stock | $3.20 | $34.8M | 0% | 13% | 1% | 75320 |
+| DAIO | Data I/O Corporation - Common Stock | $2.77 | $34.0M | 0% | 28% | 1% | 29403 |
+| GEOS | Geospace Technologies Corporation - Common St | $2.54 | $32.9M | 23% | 19% | 3% | 139799 |
+| BOF | BranchOut Food Inc. - Common Stock | $1.67 | $32.8M | 25% | 1% | 0% | 64273 |
+| HHS | Harte Hanks, Inc. - Common Stock | $4.40 | $32.8M | 19% | 7% | 0% | 144165 |
+| GRDX | GridAI Power Corp. - Common Stock | $3.18 | $32.7M | 6% | 1% | 0% | 103113 |
+| QTEX | QTREX Quantum Ltd. - Ordinary Shares | $0.81 | $29.2M | 0% | 11% | 0% | 4247601 |
+| NAMM | Namib Minerals - Ordinary Shares | $0.50 | $27.3M | 19% | 7% | 0% | 284407 |
+| ACCL | Acco Group Holdings Limited - Class A Ordinar | $1.90 | $26.5M | 0% | 24% | 0% | 3216 |
+| JVA | Coffee Holding Co., Inc. - Common Stock | $4.64 | $26.5M | 8% | 11% | 0% | 51379 |
+| EXOZ | eXoZymes Inc. - Common Stock | $2.79 | $26.3M | 0% | 12% | 0% | 13210 |
+| FTFT | Future FinTech Group Inc. - Common Stock | $2.86 | $24.8M | 8% | 21% | 2% | 32611 |
+| CRWS | Crown Crafts, Inc. - Common Stock | $2.21 | $24.0M | 22% | 2% | 0% | 48755 |
+| INDO | Indonesia Energy Corporation Limited Ordinary | $1.54 | $23.7M | 0% | 20% | 0% | 147528 |
+| CRIS | Curis, Inc. - Common Stock | $2.46 | $23.4M | 0% | 24% | 3% | 112011 |
+| AMCI | AMC Robotics Corporation - Common Stock | $0.96 | $23.0M | 9% | 21% | 0% | 179811 |
+| TOMZ | TOMI Environmental Solutions, Inc. - Common S | $2.27 | $22.8M | 3% | 1% | 2% | 15349 |
+| GOAI | Eva Live Inc. - Common Stock | $0.55 | $22.6M | 15% | 12% | 0% | 67712 |
+| DXLG | Destination XL Group, Inc. - Common Stock | $0.40 | $22.3M | 0% | 30% | 0% | 102005 |
+| YSXT | YSX Tech. Co., Ltd  - Class A Ordinary Shares | $0.92 | $22.1M | 0% | 27% | 0% | 8525280 |
+| RYOJ | rYojbaba Co., Ltd. - Common Shares | $1.91 | $22.1M | 19% | 28% | 0% | 10124 |
+| CPHI | China Pharma Holdings, Inc. Common Stock | $0.48 | $20.7M | 18% | 18% | 0% | 113058 |
+| XHLD | TEN Holdings, Inc. - Common Stock | $1.69 | $20.4M | 0% | 18% | 0% | 619342 |
+| COCP | Cocrystal Pharma, Inc. - Common Stock | $1.05 | $20.2M | 0% | 24% | 0% | 55470 |
+| HKPD | Cellyan Biotechnology Co., Ltd  - Class A Ord | $1.23 | $20.1M | 10% | 2% | 0% | 60874 |
+| DLXY | Delixy Holdings Limited - Class A Ordinary Sh | $1.20 | $19.6M | 20% | 9% | 0% | 9018 |
+| GIFT | Giftify, Inc. - Common Stock | $0.54 | $19.2M | 20% | 21% | 0% | 166600 |
+| RECT | Rectitude Holdings Ltd - Ordinary Shares | $1.29 | $18.7M | 17% | 25% | 0% | 7700 |
+| RVP | Retractable Technologies, Inc. Common Stock | $0.62 | $18.6M | 3% | 10% | 0% | 30074 |
+| FBGL | FBS Global Limited - Ordinary Shares | $1.37 | $18.5M | 1% | 21% | 0% | 18950 |
+| ONEG | OneConstruction Group Limited - Ordinary Shar | $1.03 | $16.5M | 6% | 10% | 0% | 74065 |
+| LEDS | SemiLEDS Corporation - Common Stock | $1.95 | $16.2M | 10% | 30% | 0% | 8219 |
+| ELWT | Elauwit Connection, Inc. - Common Stock | $2.23 | $14.8M | 0% | 18% | 0% | 16662 |
+| EFOI | Energy Focus, Inc. - Common Stock | $2.29 | $14.6M | 6% | 23% | 0% | 17349 |
+| ACCS | ACCESS Newswire Inc. Common Stock | $3.85 | $14.5M | 13% | 21% | 0% | 15873 |
+| SPPL | SIMPPLE LTD. - Ordinary Shares | $2.49 | $14.4M | 11% | 17% | 0% | 41570 |
+| ANPA | Rich Sparkle Holdings Limited - Ordinary Shar | $1.10 | $13.8M | 0% | 28% | 0% | 250920 |
+| ARTW | Art's-Way Manufacturing Co., Inc. - Common St | $2.56 | $13.3M | 27% | 0% | 0% | 10905 |
+| INLX | Intellinetics, Inc. Common Stock | $2.96 | $13.3M | 0% | 21% | 0% | 10726 |
+| BEEM | Beam Global - Common Stock | $0.54 | $13.0M | 1% | 12% | 0% | 215272 |
+| SMSI | Smith Micro Software, Inc. - Common Stock | $2.32 | $13.0M | 16% | 18% | 0% | 13085 |
+| NTRP | NextTrip, Inc. - Common Stock | $0.84 | $12.8M | 4% | 9% | 0% | 121360 |
+| ZDAI | DirectBooking Technology Co., Ltd. - Class A  | $1.45 | $12.2M | 7% | 1% | 0% | 16524 |
+| BSEM | BioStem Technologies, Inc. - Common Stock | $0.61 | $11.7M | 9% | 8% | 0% | 197578 |
+| LHAI | Linkhome Holdings Inc. - Common stock | $0.61 | $11.6M | 0% | 23% | 0% | 57568 |
+| LOBO | LOBO TECHNOLOGIES LTD. - Class A Ordinary Sha | $0.89 | $11.2M | 27% | 15% | 0% | 173779 |
+| AQB | AquaBounty Technologies, Inc. - Common Stock | $0.79 | $10.5M | 0% | 1% | 0% | 35569 |
+| JCTC | Jewett-Cameron Trading Company - Common Share | $2.70 | $9.5M | 0% | 20% | 0% | 8832 |
+| NWTG | Newton Golf Company, Inc. - Common Stock | $0.90 | $9.2M | 13% | 6% | 1% | 65818 |
+| MMA | Mixed Martial Arts Group Limited Ordinary Sha | $0.29 | $9.1M | 0% | 23% | 0% | 167770 |
+| GDTC | CytoMed Therapeutics Limited - Ordinary Share | $0.67 | $7.9M | 4% | 21% | 0% | 11949 |
+| BLIN | Bridgeline Digital, Inc. - Common Stock | $0.58 | $7.3M | 3% | 20% | 0% | 119138 |
+| SXTP | 60 Degrees Pharmaceuticals, Inc. - Common Sto | $1.51 | $6.8M | 2% | 5% | 0% | 412768 |
+| GITS | Global Interactive Technologies, Inc. Common  | $1.25 | $6.1M | 1% | 4% | 0% | 16430 |
+| SLGB | Smart Logistics Global Limited - Class A Ordi | $0.14 | $6.1M | 0% | 7% | 0% | 7061660 |
+| PLAG | Planet Green Holdings Corp. Common Stock | $0.42 | $6.0M | 0% | 6% | 0% | 10784316 |
+| TPST | Tempest Therapeutics, Inc. - Common Stock | $0.26 | $5.2M | 0% | 17% | 0% | 20697083 |
+| PRSO | Peraso Inc. - Common Stock | $0.24 | $5.0M | 0% | 13% | 0% | 614536 |
+| EUDA | Euda Health Holdings Limited - Class A Ordina | $2.31 | $4.4M | 0% | 8% | 0% | 232322 |
+| OLB | The OLB Group, Inc. - Common Stock | $0.14 | $4.3M | 7% | 25% | 0% | 27391116 |
+| ATCX | Atlas Critical Minerals Corporation - Common  | $1.21 | $4.2M | 0% | 1% | 0% | 12071 |
+| ZTG | Zenta Group Company Limited - Class A Ordinar | $0.35 | $4.0M | 0% | 26% | 0% | 401757 |
+| CLIK | Click Holdings Limited - Ordinary Share | $0.46 | $3.9M | 0% | 15% | 0% | 957454 |
+| VS | Versus Systems Inc. - Common Stock | $0.59 | $3.7M | 0% | 25% | 0% | 8943 |
+| NCRA | Nocera, Inc. - common stock | $1.36 | $3.5M | 1% | 29% | 0% | 30473 |
+| CNET | ZW Data Action Technologies Inc. - Common Sto | $0.93 | $3.4M | 0% | 29% | 0% | 113988 |
+| ADVB | Advanced Biomed Inc. - Common Stock | $1.80 | $3.0M | 0% | 7% | 0% | 41772 |
+| JUNS | Jupiter Neurosciences, Inc. - Common Stock | $1.00 | $1.3M | 17% | 23% | 0% | 7534299 |
+| ATPC | Agape ATP Corporation - Common Stock | $1.28 | $1.3M | 0% | 4% | 0% | 2274870 |
 
 ## Method
 
