@@ -1,10 +1,10 @@
 # Halal penny-stock screen
 
-**Last run:** 2026-12-25 · US-listed common stocks (Nasdaq, NYSE, NYSE American; no OTC) with a last close under **$5**.
+**Last run:** 2026-12-26 · US-listed common stocks (Nasdaq, NYSE, NYSE American; no OTC) with a last close under **$5**.
 
 | Screened | PASS | REVIEW | FAIL |
 |---|---|---|---|
-| 1770 | 200 | 478 | 1092 |
+| 1771 | 200 | 479 | 1092 |
 
 **Phone app:** https://faroukfrk.github.io/halal-screener-results/ (open in Chrome → ⋮ → *Add to Home screen*)
 
