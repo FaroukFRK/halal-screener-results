@@ -1,9 +1,9 @@
 {
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "screened": 1778,
   "counts": {
-    "PASS": 201,
-    "REVIEW": 478,
+    "PASS": 192,
+    "REVIEW": 487,
     "FAIL": 1099
   },
   "max_price": 5.0,
